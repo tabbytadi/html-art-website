@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="bg">
+
+<head>
+  <meta charset="utf-8">
+  <title>Поръчка и контакт — Арт Студио</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Поръчка и контакт</h1>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">За художника</a></li>
+        <li><a href="gallery.html">Галерия и цени</a></li>
+        <li><a href="order.html"><strong>Поръчка и контакт</strong></a></li>
+      </ul>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Контактна информация</h2>
+      <address>
+        Email: <a href="mailto:adiart@gmail.com">adiart@gmail.com</a><br>
+        Телефон: <a href="tel:+359888123456">+359 888 123 456</a><br>
+        София, България
+      </address>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Форма за заявка / поръчка</h2>
+      <p>Изберете налична картина или заявка за картина по поръчка.</p>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Данни за клиента</legend>
+
+          <label for="name">Имена:</label><br>
+          <input type="text" id="name" name="name" required minlength="3" placeholder="Иван Иванов"><br><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required placeholder="name@example.com"><br><br>
+
+          <label for="phone">Телефон:</label><br>
+          <input type="tel" id="phone" name="phone" pattern="[0-9+ ]{6,20}" placeholder="+359 888 123 456">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Избор на картина</legend>
+
+          <label for="art">Изберете картина:</label><br>
+          <select id="art" name="art" required>
+            <option value="">-- Моля изберете --</option>
+            <option value="art1">Отдих — 150 лв.</option>
+            <option value="art2">Планински залез — 220 лв.</option>
+            <option value="art3">Спомен от морето — 180 лв.</option>
+            <option value="art4">Пурпурни вълни — 160 лв.</option>
+            <option value="art5">Градски светлини — 250 лв.</option>
+            <option value="art6">Сгушено селце — 200 лв.</option>
+            <option value="custom">Картина по индивидуална поръчка</option>
+          </select><br><br>
+
+          <label for="qty">Брой:</label><br>
+          <input type="number" id="qty" name="qty" required min="1" max="5" value="1">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Доставка и допълнителна информация</legend>
+
+          <label for="city">Град за доставка:</label><br>
+          <input type="text" id="city" name="city" required placeholder="София"><br><br>
+
+          <label for="msg">Съобщение / уточнения:</label><br>
+          <textarea id="msg" name="message" rows="5" cols="40" required
+            placeholder="Адрес за доставка, офис на куриер или описание при поръчка"></textarea><br><br>
+
+          <label>
+            <input type="checkbox" name="terms" required>
+            Съгласен/а съм с условията за поръчка и доставка
+          </label>
+        </fieldset>
+
+        <br>
+        <button type="submit">Изпрати заявка</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <hr>
+    <p><small>&copy; 2026
